@@ -1,0 +1,16 @@
+:root{--bg:#f5f7f4;--ink:#1c2822;--mut:#566259;--blue:#244f8f;--butter:#f1c84b;--card:#fff;--line:#d9dfd8}
+@media(prefers-color-scheme:dark){:root{--bg:#141b17;--ink:#e8eee9;--mut:#a3afa6;--blue:#8db4ee;--card:#1c2621;--line:#2c3932}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue)}header{border-bottom:1px solid var(--line)}.w{max-width:760px;margin:0 auto;padding:0 18px}
+header .w{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.logo{font:700 1.25rem Georgia,serif;color:var(--ink);text-decoration:none}nav a{margin-right:14px;font-size:.95rem}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2}h1{font-size:2rem;margin:1.4rem 0 .6rem}h2{font-size:1.4rem;margin-top:2rem}
+.conv{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--butter);border-radius:6px;padding:18px;margin:18px 0}
+.row{display:grid;grid-template-columns:90px 1fr;gap:10px}@media(min-width:600px){.row{grid-template-columns:100px 1fr 1fr}}
+.row .ing{grid-column:1/-1}@media(min-width:600px){.row .ing{grid-column:auto}}
+label{display:block;font-size:.85rem;color:var(--mut);margin-bottom:3px}input,select{width:100%;font:inherit;padding:9px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+.res{font:700 2.6rem/1.1 Georgia,serif;margin:16px 0 4px;color:var(--blue)}.res small{font-size:1rem;font-weight:400;color:var(--mut);font-family:system-ui}
+table{border-collapse:collapse;width:100%;margin:10px 0}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:.9rem}
+.tags a{display:inline-block;margin:3px 6px 3px 0;padding:3px 10px;border:1px solid var(--line);border-radius:20px;text-decoration:none;font-size:.92rem;background:var(--card)}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:20px 0;font-size:.9rem;color:var(--mut)}footer a{margin-right:12px}
+:focus-visible{outline:3px solid var(--butter);outline-offset:2px}
